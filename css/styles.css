@@ -394,6 +394,8 @@ section { padding: 3.4rem 0 2rem; }
 .record-extras li:last-child { border-bottom: none; }
 .record-extras li strong { color: var(--ink); font-weight: 700; }
 .record-extras li .mono-year { font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-faint); }
+.record-extras .extras-body a { color: var(--ink); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--acid-deep); }
+.record-extras .extras-body a:hover { background: var(--acid); }
 
 /* ---------------- record sheet ---------------- */
 .record-table {

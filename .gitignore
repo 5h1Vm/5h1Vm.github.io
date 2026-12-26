@@ -22,6 +22,7 @@
 # 3) inside the allowed folders, keep these out
 /js/telemetry.js
 /js/live-hud.js
+/images/*_b64.txt
 # raw media never ships: only cropped, renamed copies in /images/ go live
 /images/**/*.mp4
 /images/**/*.mov
